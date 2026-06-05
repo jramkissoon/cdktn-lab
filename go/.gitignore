@@ -1,0 +1,12 @@
+# Go binaries
+bin/
+
+# OpenTofu / Terraform local backend state files
+.tofustate/
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# OS files
+.DS_Store
