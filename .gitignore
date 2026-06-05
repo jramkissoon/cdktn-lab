@@ -1,0 +1,35 @@
+# Binaries
+bin/
+dist/
+tmp/
+build/
+
+# Logs
+*.log
+*.out
+
+# Images
+*.qcow2
+*.img
+*.iso
+
+# Mac specific
+.DS_Store
+
+# Experimental
+_exp/
+exp/
+
+# Temporary
+tmp/
+
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Terraform/OpenTofu
+.terraform/
+*.tfstate*
+cdktf.out/
